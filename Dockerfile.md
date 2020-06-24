@@ -30,10 +30,10 @@
 ```
 1: "import" the base layer, which is a Debian Linux image that has Ruby 2.5.6 pre-installed.  
 2: cd to a temporary folder, /tmp.  
-4-18: install a bunch of dependencies. 
-20: copy over the Gemfile and Gemfile.lock from the host machine to the image. 
-21: run bundle install, which installs the project's gem dependencies. 
-23: copy everything in the host machine's project directory to /application on the image. 
-24: cd to /application. 
-25-26: clean, then compile the JS/CSS assets. 
-28: configure "entrypoint.sh" to be the startup script. This does NOT run the script just yet. The script is run when we decide to run the image, which creates a container.
+4-18: install a bunch of dependencies.  
+20: copy over the Gemfile and Gemfile.lock from the host machine to the image.  
+21: run bundle install, which installs the project's gem dependencies.  
+23: copy everything in the host machine's project directory to /application on the image.  
+24: cd to /application.  
+25-26: clean, then compile the JS/CSS assets.  
+28: configure "entrypoint.sh" to be the startup script. This does NOT run the script just yet. The script is run when we decide to run the image, which creates a container.  
