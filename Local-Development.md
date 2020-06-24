@@ -7,7 +7,7 @@ git clone https://github.com/asuc-octo/Beehive.git
 git clone https://github.com/LEON-MING/beehive-secrets
 cp beehive-secrets/.env Beehive/
 cp beehive-secrets/database.yml Beehive/config/
-cp beehive-secrets/
+cp beehive-secrets/Dockerrun.aws.json Beehive/
 gem install bundler
 brew install libpqxx
 cd Beehive
