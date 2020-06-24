@@ -13,8 +13,8 @@ cp beehive-secrets/*.pem Beehive/config/apache2/
 ```
 
 # Running the Server
-Locally this can take 1 of 2 forms: 1) spinning up the Docker container, or 2) running puma, the local app server.
-Method 1:
+Locally this can take 1 of 2 forms.
+Method 1: Spinning up the Docker container
 ```
 cd Beehive
 docker-compose up --build
@@ -22,7 +22,7 @@ sudo vim /etc/hosts
 add “127.0.0.1 beehive.berkeley.edu” to the end of /etc/hosts
 
 ```
-Method 2:
+Method 2: Running Puma, the local app server.
 ```
 cd Beehive
 rails serve
