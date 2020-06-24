@@ -28,8 +28,8 @@
  27 
  28 CMD ["bash", "entrypoint.sh"]
 ```
-1: "import" the base layer, which is a Debian Linux image that has Ruby 2.5.6 pre-installed.
-2: cd to a temporary folder, /tmp
+1: "import" the base layer, which is a Debian Linux image that has Ruby 2.5.6 pre-installed  
+2: cd to a temporary folder, /tmp  
 4-18: install a bunch of dependencies
 20: copy over the Gemfile and Gemfile.lock from the host machine to the image
 21: run bundle install, which installs the project's gem dependencies
