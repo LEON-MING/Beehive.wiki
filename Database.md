@@ -7,6 +7,7 @@ Our database is a Postgres instance hosted on AWS RDS (Relational Database Servi
 2) The lifecycle of the database should not be tied to the lifecycle of the application server. Very infrequently do we ever need to touch anything related to the database on AWS.
 
 # Making Yourself an Admin
+Note: you need to have completed the first-time setup routine.
 ```
 rails console
 u = User.find_by(email: [your email])
