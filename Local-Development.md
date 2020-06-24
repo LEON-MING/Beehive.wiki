@@ -1,4 +1,4 @@
-# First Time Setup
+# First Time Setup & Dependencies
 Install docker  
 Install rbenv  
 Install the right version of ruby with rbenv
