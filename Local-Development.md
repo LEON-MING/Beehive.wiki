@@ -1,5 +1,3 @@
-Please read this doc: https://docs.google.com/document/d/15aUaZvXgN4vx0uydY9dOGFsGi6fUIIlI4yiJIS02Lyg/edit
-
 # First Time Setup
 Install docker  
 Install rbenv  
@@ -10,6 +8,9 @@ git clone https://github.com/LEON-MING/beehive-secrets
 cp beehive-secrets/.env Beehive/
 cp beehive-secrets/database.yml Beehive/config/
 cp beehive-secrets/*.pem Beehive/config/apache2/
+gem install bundler
+brew install libpqxx
+bundle // re-run whenever you add or remove gems from the Gemfile
 ```
 
 # Running the Server
@@ -28,3 +29,13 @@ cd Beehive
 rails serve
 ```
 The second method is sufficient most of the time, but the first one is very helpful if you would like to emulate the production environment.
+
+
+# Some quick git commands:
+```
+git pull
+git push origin [branch-name]
+git remote -v // view all remote locations/repos
+git branch // view branches and which one you’re on
+git checkout [branch-name] // go to branch-name
+```
