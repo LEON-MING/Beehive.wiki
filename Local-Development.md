@@ -1,8 +1,8 @@
 Please read this doc: https://docs.google.com/document/d/15aUaZvXgN4vx0uydY9dOGFsGi6fUIIlI4yiJIS02Lyg/edit
 
 # First Time Setup
-Install docker 
-Install rbenv 
+Install docker  
+Install rbenv  
 Install the right version of ruby with rbenv
 ```
 git clone https://github.com/asuc-octo/Beehive.git
