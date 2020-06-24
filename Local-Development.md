@@ -13,7 +13,7 @@ cp beehive-secrets/*.pem Beehive/config/apache2/
 ```
 
 # Running the Server
-Locally this can take 1 of 2 forms.
+Locally this can take 1 of 2 forms.  
 Method 1: Spinning up the Docker container
 ```
 cd Beehive
